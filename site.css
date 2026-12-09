@@ -235,4 +235,5 @@ footer .follow{margin:.2em 0 .6em;font-weight:600}
 .present .clue{margin:10px 0 0;font-size:.9rem;line-height:1.5}
 @keyframes shake{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
 @media (prefers-reduced-motion:reduce){.present summary:hover .box,.present summary:focus-visible .box{animation:none}}
-.form{width:100%;height:760px;border:0;border-radius:12px;background:var(--card)}
+/* tall enough for the whole tester form at phone width (1438px), so it never scrolls inside a scrolling page */
+.form{width:100%;height:1480px;border:0;border-radius:12px;background:var(--card)}
