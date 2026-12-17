@@ -237,3 +237,10 @@ footer .follow{margin:.2em 0 .6em;font-weight:600}
 @media (prefers-reduced-motion:reduce){.present summary:hover .box,.present summary:focus-visible .box{animation:none}}
 /* tall enough for the whole tester form at phone width (1438px), so it never scrolls inside a scrolling page */
 .form{width:100%;height:1480px;border:0;border-radius:12px;background:var(--card)}
+/* the Pipisodes page: the newest big, then every one in a grid (9:16 videos) */
+.eps{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:24px 18px}
+.ep video{width:100%;height:auto;aspect-ratio:9/16;border-radius:16px;display:block;background:var(--lcd)}
+.ep h3{font-size:1rem;margin:10px 0 2px}.ep .when{color:var(--soft);font-size:.85rem;margin:0 0 6px}.ep p{margin:0 0 4px;font-size:.92rem}
+.ep-new .ep{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:24px;align-items:center}.ep-new .ep h3{font-size:1.3rem}.ep-new .ep p{font-size:1rem}
+@media (max-width:620px){.ep-new .ep{grid-template-columns:none}.ep-new video{max-width:320px;margin:0 auto}}
+@media (max-width:620px){.eps{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.eps .ep p{font-size:.85rem}}
